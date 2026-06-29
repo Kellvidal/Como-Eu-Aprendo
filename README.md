@@ -66,6 +66,8 @@ dos Santos Ribeiro, L. L., & Johnson, L. F. (2023). Neurociência aplicada à ed
 
 Neri, K. P. (2017). Neurociência Aplicada à Educação: teorias da aprendizagem. Maiêutica-Pedagogia, 5(1).
 
+https://comoaprendo-dxqkzjjz.manus.space 
+
 Marinho, M. C., Soares, F. D., da Silva, M. R., da Silva, R. G., da Silva, D. P., & Ribeiro, L. B. (2024). Neurociência aplicada à educação: como a tecnologia está transformando o aprendizado. Revista Ibero-Americana de Humanidades, Ciências e Educação, 10(8), 552-566.
 
 Bartelle, L. B., & Neto, G. B. (2019). A neurociência e a educação por meio das tecnologias. Poíesis Pedagógica, 17(1), 84-96.
