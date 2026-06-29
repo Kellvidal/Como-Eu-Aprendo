@@ -6,23 +6,20 @@ Ensino Fundamental e Ensino Médio
 
 FINALIDADE, OBJETIVO: 
 
-trazer para o professor a possibilidade de saber como seu aluno aprende.
+trazer para o professor a possibilidade de saber como seu aluno aprende com dados e resultados de avaliações externas, lançamento dos professores, passando pelo rigor da BNCC e CRMG, taxonomia de Bloom, trabalhados com a Neurociência – DUA (Desenho Universal de Aprendizagem).
 
 [DADOS DE ENTRADA DO USUÁRIO]
-1. DADOS INSTITUCIONAIS: Relatórios brutos de proficiência do SIMAVE/CAEd (Ex: Turma do 7º ano com baixo desempenho em leitura).
-2. AMBIÊNCIA E CONTEXTO LOCAL: Realidade sociocultural dos alunos e seus interesses lúdicos (Ex: Alunos gostam de jogos digitais/montagem, mas enfrentam barreiras de atenção e falta de materiais didáticos em casa).
-3. INTENCIONALIDADE DO PROFESSOR: Tempo disponível e foco da intervenção (Ex: Aula em formato de metodologia ativa de 2 tempos de 50 minutos).
-
----
-[DIRETRIZES DE PROCESSAMENTO MANDATÓRIAS]
-- BNCC e CRMG: Mapeie as habilidades deficitárias do SIMAVE e encontre seus códigos correspondentes no Currículo de Referência de Minas Gerais.
-- Taxonomia de Bloom: Identifique o nível cognitivo atual dos alunos (geralmente lembrar/identificar) e estabeleça os objetivos para que eles avancem progressivamente (aplicar/analisar).
-- Desenho Universal para a Aprendizagem (DUA) - Princípio II (Ação e Expressão): Você DEVE eliminar barreiras tradicionais (textos excessivamente longos ou avaliações rígidas de lápis e caneta). Proponha opções com variação de resposta física (Diretriz 4) e múltiplos meios de comunicação/construção manipulável (Diretriz 5).
-- Ética do Cuidado: O diagnóstico e o plano devem ser acolhedores, contínuos, focados no desenvolvimento processual e não em burocracia ou rotulação de alunos.
-
----
-[FORMATO DA SAÍDA ESPERADA]
-Gere a resposta rigorosamente estruturada em Markdown, utilizando tabelas e divisões em blocos claros para garantir a scannability do professor:
+1.	DADOS INSTITUCIONAIS: Relatórios brutos de proficiência do SIMAVE/CAEd (Ex: Turma do 7º ano com baixo desempenho em leitura).
+2.	AMBIÊNCIA E CONTEXTO LOCAL: Realidade sociocultural dos alunos e seus interesses lúdicos (Ex: Alunos gostam de jogos digitais/montagem, mas enfrentam barreiras de atenção e falta de materiais didáticos em casa).
+3.	INTENCIONALIDADE DO PROFESSOR: Tempo disponível e foco da intervenção (Ex: Aula em formato de metodologia ativa de 2 tempos de 50 minutos).
+________________________________________
+[DIRETRIZES DE PROCESSAMENTO OBRIGATÓRIOS]
+•	BNCC e CRMG: Mapeia as habilidades deficitárias do SIMAVE e encontra seus códigos correspondentes no Currículo de Referência de Minas Gerais.
+•	Taxonomia de Bloom: Identifica o nível cognitivo atual dos alunos (geralmente lembrar/identificar) e estabelece os objetivos para que eles avancem progressivamente (aplicar/analisar).
+•	Desenho Universal para a Aprendizagem (DUA) - Princípio II (Ação e Expressão): elimina barreiras tradicionais (textos descontraídos longos ou desenhos de lápis e caneta). Propõe opções com variação de resposta física (Diretriz 4) e múltiplos meios de comunicação/construção manipuláveis (Diretriz 5).
+•	Ética do Cuidado: O diagnóstico e o plano serão acolhedores, contínuos, focados no desenvolvimento processual e não em burocracia ou rotulagem de alunos.
+________________________________________
+[FORMATO DA SAÍDA ESPERADA] : Diagnóstico de Aprendizagem baseado em Neurociência, Plano de aula, atividades para recomposição de aprendizagem.
 
 "Neurociência da Aprendizagem: Otimizando Estratégias Cognitivas através de Sistemas de Estudo Baseados em Evidências. A aplicação prática desses fundamentos neurocientíficos exige a integração de funções executivas e metacognitivas para estruturar processos de aquisição de conhecimento mais eficazes (Coelho & Malheiro, 2021; Pacheco, 2025). Nesse sentido, a adoção de técnicas como o método Feynman promove a manipulação ativa da informação, permitindo que o aprendiz mobilize recursos neurobiológicos fundamentais para consolidar o entendimento (Rodrigues, 2023). Adicionalmente, a superação da curva natural de esquecimento depende da implementação de ciclos de repetição espaçada, que exigem atenção focada para fortalecer as conexões neurais responsáveis pela retenção a longo prazo. Além disso, a personalização dessas metodologias deve considerar a influência das emoções e a aprendizagem multimodal, visto que a regulação emocional desempenha um papel crítico na otimização da plasticidade cerebral (Sousa et al., 2025). Dessa forma, a articulação entre o conhecimento consciente e as estratégias cognitivas permite uma interação sistêmica que favorece o desempenho acadêmico, sendo essencial reconhecer que o bem-estar emocional atua como um mediador central na consolidação das funções nervosas superiores (Carvalho et al., 2019; Sousa & Trajano, 2025). Nesse contexto, a integração de tecnologias educacionais adaptativas emerge como uma ferramenta facilitadora, permitindo que a prática repetida seja estruturada de maneira personalizada para atender aos ritmos biológicos distintos de cada estudante (Arndt et al., 2024; Tipula et al., 2024). 
 Adicionalmente, ao incorporar o reforçamento espaciado com o monitoramento contínuo das respostas afetivas do aluno, é possível criar ambientes de aprendizagem que fomentam não apenas a retenção de conteúdo, mas também a motivação intrínseca necessária para a plasticidade cerebral duradoura (Catalán & Ruiz, 2025; Soto et al., 2025). Dessa forma, a aplicação de práticas pedagógicas emocionalmente significativas, aliada a ambientes de estímulo enriquecidos, consolida-se como um diferencial estratégico para o engajamento cognitivo e a eficácia das conexões neuronais (Lazzari et al., 2025). Por outro lado, a implementação efetiva desses modelos exige a capacitação docente interdisciplinar para garantir a validação contínua dos princípios neurocientíficos aplicados ao contexto acadêmico (Cervino, 2025)."
